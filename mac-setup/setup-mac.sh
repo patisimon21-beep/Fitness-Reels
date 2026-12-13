@@ -1,0 +1,55 @@
+#!/usr/bin/env bash
+# MacBook-Setup: holt alles nach, was in der Handy-/Cloud-Session eingerichtet wurde (Stand 2026-12-13).
+# Wiederholbar: bereits Installiertes wird übersprungen. Am Ende: ~/.claude/mac-setup-done
+set -uo pipefail
+P=~/Projekte; mkdir -p "$P" "$P/plugins" ~/.config/reels
+ok(){ echo "✅ $*"; }; warn(){ echo "⚠️  $*"; FEHLER+=("$*"); }; FEHLER=()
+
+command -v brew >/dev/null || { echo "Homebrew fehlt. Erst installieren (braucht dein Mac-Passwort):"; echo '/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"'; exit 1; }
+
+# 1) Grundwerkzeuge
+brew install node python@3.12 uv ffmpeg git gh && ok "Node, Python, uv, ffmpeg, git, gh" || warn "brew-Grundwerkzeuge"
+brew install --cask blender && ok "Blender" || warn "Blender"
+
+# 2) Projekte holen (privates Repo braucht einmal: gh auth login)
+gh auth status >/dev/null 2>&1 || gh auth login
+for r in Fitness-Reels Ki-Videos; do
+  d="$P/$(echo $r | tr A-Z a-z)"; [ -d "$d" ] || gh repo clone patisimon21-beep/$r "$d"
+  [ -f "$d/reels/package.json" ] && (cd "$d/reels" && npm install --silent) && ok "$r + Remotion"
+done
+
+# 3) Python-Werkzeuge (Whisper, Freistellen, yt-dlp)
+uv tool install yt-dlp >/dev/null 2>&1; uv venv -q --python 3.12 ~/.reels-venv 2>/dev/null
+VIRTUAL_ENV=~/.reels-venv uv pip install -q faster-whisper "rembg[cpu]" numpy scipy pillow && ok "Whisper, rembg" || warn "Python-Werkzeuge"
+
+# 4) Claude-Plugins
+[ -d "$P/plugins/TokenEconomizer" ] || git clone -q --depth 1 https://github.com/microsoft/TokenEconomizer.git "$P/plugins/TokenEconomizer"
+for m in "$P/plugins/TokenEconomizer" thedotmack/claude-mem DietrichGebert/ponytail Leonxlnx/taste-skill obra/superpowers-marketplace; do
+  claude plugin marketplace add "$m" >/dev/null 2>&1; done
+for p in tokeneconomizer@tokeneconomizer claude-mem@thedotmack ponytail@ponytail taste-skill@taste-skill superpowers@superpowers-marketplace; do
+  claude plugin install "$p" >/dev/null 2>&1 && ok "Plugin $p" || warn "Plugin $p (evtl. schon da / über claude.ai synchronisiert)"; done
+
+# 5) MCP-Server: Blender + FFmpeg (auf dem Mac zusätzlich der Mac-only video-creator/ffmpeg-mcp)
+claude mcp add -s user blender -e DISABLE_TELEMETRY=true -- uvx blender-mcp >/dev/null 2>&1; ok "Blender-MCP"
+uvx mcp-for-blender install-addon && ok "Blender-Add-on kopiert" || warn "Blender-Add-on (manuell: siehe MAC-SETUP.md)"
+claude mcp add -s user ffmpeg -- uvx --with "mcp<2" ffmpeg-mcp-lite >/dev/null 2>&1; ok "FFmpeg-MCP (lite)"
+[ -d "$P/plugins/ffmpeg-mcp" ] || git clone -q --depth 1 https://github.com/video-creator/ffmpeg-mcp.git "$P/plugins/ffmpeg-mcp"
+(cd "$P/plugins/ffmpeg-mcp" && uv sync -q) && claude mcp add -s user ffmpeg-mac -- uv --directory "$P/plugins/ffmpeg-mcp" run ffmpeg-mcp >/dev/null 2>&1 && ok "FFmpeg-MCP (Mac-Version)"
+
+# 6) Chatterbox (Gratis-Stimme, läuft auf Apple-Chip schneller)
+uv venv -q --python 3.11 ~/.chatterbox-venv 2>/dev/null; VIRTUAL_ENV=~/.chatterbox-venv uv pip install -q chatterbox-tts && ok "Chatterbox" || warn "Chatterbox"
+
+# 7) Mac-Apps aus den Reels (gibt es in der Cloud nicht)
+for c in cap appflowy; do brew install --cask $c >/dev/null 2>&1 && ok "App $c" || warn "App $c: manuell laden (MAC-SETUP.md)"; done
+warn "Manuell: FreeLLMAPI-App + OpenWhispr laden (Links in MAC-SETUP.md)"
+
+# 7b) Chat-Verlauf nach jeder Antwort automatisch sichern
+python3 "$P/fitness-reels/scripts/hook_einrichten.py" && ok "Chat-Sicherung"
+
+# 8) Schlüssel-Datei (Werte trägst DU lokal ein, nie in den Chat)
+K=~/.config/reels/keys.env
+[ -f "$K" ] || { printf 'export GEMINI_API_KEY=""\nexport ELEVENLABS_API_KEY=""\nexport INSTAGRAM_TOKEN=""\n' > "$K"; chmod 600 "$K"; }
+grep -q reels/keys.env ~/.zshrc 2>/dev/null || echo '[ -f ~/.config/reels/keys.env ] && source ~/.config/reels/keys.env' >> ~/.zshrc
+echo; echo "Schlüssel eintragen: open -e $K"
+
+date > ~/.claude/mac-setup-done; echo; echo "Fertig. Offene Punkte:"; printf ' - %s\n' "${FEHLER[@]:-keine}"

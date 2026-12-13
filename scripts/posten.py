@@ -18,7 +18,10 @@ a = ap.parse_args()
 
 def req(url, data=None, headers=None, raw=None):
     body = raw if raw is not None else (urllib.parse.urlencode(data).encode() if data else None)
-    r = urllib.request.Request(url, data=body, headers=headers or {}, method='POST' if body is not None else 'GET')
+    headers = dict(headers or {})
+    if os.environ.get('INSTAGRAM_TOKEN'):  # auf dem Mac; in der Cloud haengt der Proxy den Token an
+        headers['Authorization'] = 'OAuth ' + os.environ['INSTAGRAM_TOKEN']
+    r = urllib.request.Request(url, data=body, headers=headers, method='POST' if body is not None else 'GET')
     try:
         return json.load(urllib.request.urlopen(r, timeout=600))
     except urllib.error.HTTPError as e:

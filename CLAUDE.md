@@ -3,6 +3,17 @@
 Instagram-Kanal über Sport, Gym, Laufen und Fitness. Sprache: Deutsch, locker mit "du".
 Die Person ist kein Entwickler: kurz und einfach erklären, keine Fachbegriffe ohne Erklärung.
 
+## MacBook (kommt ca. 2026-12-20) – automatisch nachholen
+Läuft Claude auf macOS (`uname` = Darwin) und fehlt `~/.claude/mac-setup-done`: sofort `mac-setup/MAC-SETUP.md`
+lesen und ausführen (alle Plugins, MCPs, Blender, Chatterbox, Mac-only-Sachen wie video-creator/ffmpeg-mcp, FreeLLMAPI-App).
+Schlüssel kommen auf dem Mac aus `~/.config/reels/keys.env` (GEMINI_API_KEY, ELEVENLABS_API_KEY, INSTAGRAM_TOKEN).
+
+## Alles speichern (ausdrücklicher Wunsch)
+- Jeder Chat wird nach jeder Antwort automatisch nach `gespraeche/` gesichert (Stop-Hook `scripts/chat_export.py`,
+  einrichten mit `python3 scripts/hook_einrichten.py`). Schlüssel werden geschwärzt.
+- Alles, was die Person sagt/wünscht, und alles, was installiert oder heruntergeladen wird, zusätzlich kurz in
+  `stil/log.md` bzw. `stil/setup-3d.md` festhalten. Ki-Videos ist ÖFFENTLICH → Privates nur hier ablegen.
+
 ## Gedächtnis: immer zuerst lesen
 - `stil/voice.md` – Sprechstil, Zielgruppe, Themen, No-Gos. Gilt für jedes Skript und jede Caption.
 - `stil/analysen/` – je eine Datei pro analysiertem Video (eigene Reels und Vorbilder).
