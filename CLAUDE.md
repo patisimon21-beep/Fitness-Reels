@@ -40,3 +40,12 @@ Installiert: claude-code-setup (offiziell, `.claude/settings.json`).
 Bewusst NICHT installiert: Task Observer (zu aufwendig, Gedächtnis läuft über `stil/`),
 claude-mem (Cloud-Sitzung löscht seine Datenbank), Headroom und OmniRoute (nur lokal möglich,
 OmniRoute schickt Daten an Dritte). Nicht erneut vorschlagen, außer die Person fragt.
+
+## Instagram API (verbunden 2026-12-13)
+- Konto @schaubep, Instagram-Konto-ID `17841421648524379`.
+- Zugang über **graph.facebook.com** (System-User-Token „Neu System User“ aus dem Business-Manager, läuft nie ab,
+  liegt als Network secret in der Umgebung; Header Authorization: Bearer – nie selbst einfügen).
+  graph.instagram.com funktioniert mit diesem Token NICHT.
+- Lesen: `curl -s "https://graph.facebook.com/v23.0/17841421648524379?fields=username,followers_count,media_count"`,
+  Beiträge: `.../17841421648524379/media?fields=id,media_type,timestamp,like_count,comments_count,permalink`.
+- Posten: NIE ohne ausdrückliches OK der Person (Video + Caption vorher zeigen). Upload braucht noch rupload.facebook.com.
