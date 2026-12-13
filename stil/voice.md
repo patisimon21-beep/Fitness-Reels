@@ -33,3 +33,8 @@ Sport, Gym, Laufen, Fitness
 - Lyric-Text Variante 2: ein Wort mittig, Serif-Großbuchstaben, Schlüsselwörter rot,
   am Ende Font-Zerfall (Glitch/handschriftlich).
 - Outro mit Instagram-Logo + Handle.
+
+## Bewährte Bausteine
+- Klon-Reel: 3 Versionen von mir (müde / zweifelnd / zieht durch) als Bild für innere Stimmen –
+  passt perfekt zur Message. Klon-Skript: `scripts/klon.py` (Stativ, Kamera darf sich nicht bewegen).
+- Text-Look: Keywords Anton rot (#e0182d) groß, Rest Cinzel weiß, Wörter ploppen nacheinander auf.
