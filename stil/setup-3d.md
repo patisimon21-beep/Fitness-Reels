@@ -23,3 +23,14 @@
    „MCP for Blender“ → „Start MCP Server“).
 3. `claude mcp add ffmpeg -- uvx --with "mcp<2" ffmpeg-mcp-lite`
 4. Im Projektordner: `npx skills add remotion-dev/skills`
+
+## Plugins (2026-12-13, aus Reel "5 Plugins" + TokenEconomizer)
+- ✅ TokenEconomizer (microsoft, Token sparen: lernt Fakten, blendet ungenutzte Tools aus, Schleifen-Bremse). Status: `/tokeneconomizer:status`
+- ✅ Claude-Mem (thedotmack, Gedächtnis über Chats). Achtung: Datenbank liegt im Container (~/.claude-mem) und ist nach dem
+  Zurücksetzen weg → das echte Gedächtnis bleiben CLAUDE.md + stil/.
+- ✅ Ponytail (DietrichGebert, kürzester Code, der funktioniert)
+- ✅ Taste Skill (Leonxlnx, besseres Design für Websites/UI)
+- ✅ Superpowers (war schon da, über claude.ai synchronisiert)
+- ❌ FreeLLMAPI bewusst NICHT: kein Plugin, sondern ein Server, der Claude durch fremde Gratis-Modelle ersetzt und
+  API-Keys von vielen Anbietern braucht. Code würde an diese Anbieter gehen.
+- Alles steht im Setup-Skript der Cloud-Umgebung und wird pro neuer Session neu installiert.
