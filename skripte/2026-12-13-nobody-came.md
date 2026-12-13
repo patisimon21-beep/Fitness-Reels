@@ -14,7 +14,7 @@ Länge 13,8 s, 9:16, ohne Musik (Song in Instagram hinzufügen). Remotion: `reel
 ## Clips (Originale vom 2026-12-13)
 | Zeit | Clip | Quelle |
 |---|---|---|
-| 0–5,0 | Klon: Mitte IMG_2020 ab 102,5 s, links ab 12,5 s (x<0,25), rechts ab 88,5 s (x>0,58) | `scripts/klon.py` |
+| 0–5,0 | Klon (v2, KI-Masken): Mitte IMG_2020 ab 102,5 s, links ab 12,5 s (x<0,22), rechts ab 88,5 s (x>0,62) | `scripts/klon.py` |
 | 5,0 | IMG_1983 Klimmzug Hoodie | 1,4 s |
 | 6,0 | IMG_1979 Muscle-up | 31,5 s |
 | 7,2 | IMG_1977 Schrägbank KH | 19,5 s |

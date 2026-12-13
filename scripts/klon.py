@@ -3,7 +3,10 @@ Aufruf: python3 scripts/klon.py VIDEO OUT.mp4 DAUER BASIS_START REVEAL "START:X0
   BASIS_START  = Startzeit (s) der Szene, die ueberall sichtbar ist (z. B. Mitte)
   REVEAL       = Sekunde im Ergebnis, ab der die Klone erscheinen (mit weissem Blitz)
   START:X0:X1  = Klon: Startzeit im Quellvideo, sichtbarer Bildbereich X0..X1 (0..1 der Breite)
+Mit KLON_MASKEN=1 (Standard) wird jede Person per KI (rembg) freigestellt: Klone werden nicht an
+der Bereichsgrenze abgeschnitten und die Person der Basis-Szene liegt immer vorne.
 """
+import os
 import subprocess, sys, json
 import numpy as np
 
@@ -27,8 +30,20 @@ x = np.arange(w) / w
 def band(a, b, f=0.03):
     return np.clip(np.minimum((x - a) / f + 0.5, (b - x) / f + 0.5), 0, 1)[None, :, None]
 
+use_masks = os.environ.get("KLON_MASKEN", "1") == "1"
+if use_masks:
+    from rembg import new_session, remove
+    from PIL import Image, ImageFilter
+    sess = new_session("u2net_human_seg")
+    def person(img, grow=9, blur=5):
+        m = remove(Image.fromarray(img), session=sess, only_mask=True)
+        m = m.filter(ImageFilter.MaxFilter(grow)).filter(ImageFilter.GaussianBlur(blur))
+        return (np.asarray(m, np.float32) / 255)[:, :, None]
+    def wide(a, b, extra=0.15):
+        return band(a - extra, b + extra, 0.08)
+
 rb = reader(base_t)
-rs = [(reader(s - reveal), band(a, b)) for s, a, b in clones]
+rs = [(reader(s - reveal), band(a, b), wide(a, b) if use_masks else None) for s, a, b in clones]
 enc = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{w}x{h}", "-r", str(fps),
                         "-i", "-", "-c:v", "libx264", "-crf", "16", "-pix_fmt", "yuv420p", dst], stdin=subprocess.PIPE)
 n, size = 0, w * h * 3
@@ -38,11 +53,16 @@ while n < dur * fps:
         break
     out = np.frombuffer(b, np.uint8).reshape(h, w, 3).astype(np.float32)
     t = n / fps
-    for r, a in rs:
+    base_img = np.frombuffer(b, np.uint8).reshape(h, w, 3)
+    protect = person(base_img, grow=15) * band(0.2, 0.8, 0.1) if (use_masks and t >= reveal) else 0
+    for r, a, wd in rs:
         c = r.stdout.read(size)
         if len(c) < size or t < reveal:
             continue
-        out = out * (1 - a) + np.frombuffer(c, np.uint8).reshape(h, w, 3).astype(np.float32) * a
+        img = np.frombuffer(c, np.uint8).reshape(h, w, 3)
+        if use_masks:
+            a = np.maximum(a, person(img) * wd) * (1 - protect)
+        out = out * (1 - a) + img.astype(np.float32) * a
     if reveal <= t < reveal + 0.25:  # weisser Blitz beim Erscheinen
         k = 1 - (t - reveal) / 0.25
         out = out * (1 - 0.85 * k) + 255 * 0.85 * k

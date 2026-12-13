@@ -38,3 +38,4 @@ Sport, Gym, Laufen, Fitness
 - Klon-Reel: 3 Versionen von mir (müde / zweifelnd / zieht durch) als Bild für innere Stimmen –
   passt perfekt zur Message. Klon-Skript: `scripts/klon.py` (Stativ, Kamera darf sich nicht bewegen).
 - Text-Look: Keywords Anton rot (#e0182d) groß, Rest Cinzel weiß, Wörter ploppen nacheinander auf.
+- Klon-Effekt immer mit KI-Masken (Standard in scripts/klon.py): sonst werden Beine/Arme an der Trennlinie abgeschnitten.
