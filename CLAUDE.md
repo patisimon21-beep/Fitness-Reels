@@ -43,7 +43,8 @@ OmniRoute schickt Daten an Dritte). Nicht erneut vorschlagen, außer die Person 
 
 ## Instagram API (verbunden 2026-12-13)
 - Konto @schaubep, Instagram-Konto-ID `17841421648524379`.
-- Zugang über **graph.facebook.com** (System-User-Token „Neu System User“ aus dem Business-Manager, läuft nie ab,
+- Zugang über **graph.facebook.com** (System-User-Token „Claude“ aus dem Business-Manager, läuft nie ab,
+  Rechte inkl. instagram_manage_insights + pages_read_engagement;
   liegt als Network secret in der Umgebung; Header Authorization: Bearer – nie selbst einfügen).
   graph.instagram.com funktioniert mit diesem Token NICHT.
 - Lesen: `curl -s "https://graph.facebook.com/v23.0/17841421648524379?fields=username,followers_count,media_count"`,
@@ -51,4 +52,8 @@ OmniRoute schickt Daten an Dritte). Nicht erneut vorschlagen, außer die Person 
 - Posten: `python3 scripts/posten.py video.mp4 caption.txt` lädt nur hoch (unsichtbar, verfällt 24 h);
   erst mit `--veroeffentlichen` wird gepostet – NUR nach ausdrücklichem OK der Person (Video + Caption vorher zeigen).
   Upload-Server rupload.facebook.com hat denselben Token (Network secret). Test-Upload am 2026-12-13: FINISHED.
+- Statistiken pro Reel: `curl -s ".../<media-id>/insights?metric=reach,views,saved,shares,likes,comments,total_interactions,ig_reels_avg_watch_time"`
+  (avg_watch_time in ms). Nach jedem Post auswerten und Erkenntnisse in stil/ eintragen.
+- Vorbilder/fremde Profi-Accounts: `curl -sg ".../17841421648524379?fields=business_discovery.username(NAME){followers_count,media_count,media.limit(20){like_count,comments_count,timestamp,permalink,caption}}"`
+  (curl -g wegen der Klammern!).
 - Limit 100 Posts/Tag. Musik kann per API nicht hinzugefügt werden → wenn Musik gewünscht, in der App posten.
