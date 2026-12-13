@@ -7,7 +7,7 @@ export const Root = () => (
   <Composition
     id="NobodyCame"
     component={NobodyCame}
-    durationInFrames={413}
+    durationInFrames={302}
     fps={30}
     width={1080}
     height={1920}

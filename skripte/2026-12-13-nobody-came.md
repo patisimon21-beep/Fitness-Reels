@@ -1,3 +1,20 @@
+# Reel: "Nobody came to help me" – Version 3 (aktuell)
+
+Klon-Version (v1/v2) verworfen: Querformat-Clip mit Balken wirkte klein und unruhig, Text war unscharf.
+v3: alles Vollbild 9:16, ~10 s, Text scharf (Render mit --image-format=png --crf=12, harter schmaler Schatten).
+
+## Text v3
+0,0  **NOBODY** came to help me.          (IMG_1979 Muscle-up ab 31,5)
+1,3  So I stopped **WAITING.**            (IMG_2020 Maschine ab 102,5, Mitte hochkant ausgeschnitten)
+2,6  Not the tired one.                   (IMG_1983 ab 1,2)
+3,6  Not the **DOUBTER.**                 (IMG_1977 ab 19,5)
+4,5  I feed the one who shows **UP.**     (IMG_2033 ab 1,0 · IMG_2027 ab 4,0)
+6,3  Every single **DAY.**                (IMG_1980 ab 1,2)
+7,3  Especially when **NOBODY** is watching. (IMG_1975 Handstand ab 41,0)
+
+---
+Alte Version:
+
 # Reel: "Nobody came to help me" (Klon-Reel)
 
 Länge 13,8 s, 9:16, ohne Musik (Song in Instagram hinzufügen). Remotion: `reels/src/NobodyCame.tsx`.

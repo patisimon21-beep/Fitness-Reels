@@ -39,3 +39,6 @@ Sport, Gym, Laufen, Fitness
   passt perfekt zur Message. Klon-Skript: `scripts/klon.py` (Stativ, Kamera darf sich nicht bewegen).
 - Text-Look: Keywords Anton rot (#e0182d) groß, Rest Cinzel weiß, Wörter ploppen nacheinander auf.
 - Klon-Effekt immer mit KI-Masken (Standard in scripts/klon.py): sonst werden Beine/Arme an der Trennlinie abgeschnitten.
+- Feedback Reel 1: Text muss gestochen scharf sein (Remotion immer mit `--image-format=png --crf=12`,
+  kein weicher breiter Glow). Effekte nur, wenn sie wirklich sauber aussehen – sonst weglassen.
+  Querformat-Clips mit schwarzen Balken wirken schwach; lieber Vollbild 9:16.
