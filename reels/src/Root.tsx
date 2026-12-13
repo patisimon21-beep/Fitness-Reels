@@ -1,9 +1,11 @@
 import {Composition} from 'remotion';
 import {Reel} from './Reel';
 import {NobodyCame} from './NobodyCame';
+import {NobodyCamePower} from './NobodyCamePower';
 
 export const Root = () => (
   <>
+  <Composition id="NobodyCamePower" component={NobodyCamePower} durationInFrames={408} fps={30} width={1080} height={1920} />
   <Composition
     id="NobodyCame"
     component={NobodyCame}

@@ -1,3 +1,13 @@
+# Reel: "Nobody came to help me" – POWER-Version (aktuell)
+
+Stimme: ElevenLabs Harry (eleven_v4), schreiend, `stimmproben/power_harry_v4.m4a`. 13,6 s.
+Remotion: `reels/src/NobodyCamePower.tsx` (Zoom-Stöße auf geschriene Wörter). Wort-Zeiten per Whisper.
+Schnitte Frame-genau (30 fps): 0 42 91 137 174 209 233 253 272 312 408
+Clips: 1979@31,5 · 2020@102,5 (hochkant) · 1983@1,2 · 1977@19,5 · 2033@0,8 · 2027@4,0 ·
+1980@1,2 (EVERY) · 1979@18,0 (SINGLE) · 1983@3,0 (DAY) · 1975@41,0 (Handstand, Schluss)
+
+---
+
 # Reel: "Nobody came to help me" – Version 3 (aktuell)
 
 Klon-Version (v1/v2) verworfen: Querformat-Clip mit Balken wirkte klein und unruhig, Text war unscharf.
