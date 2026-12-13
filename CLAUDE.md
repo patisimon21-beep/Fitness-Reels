@@ -56,4 +56,5 @@ OmniRoute schickt Daten an Dritte). Nicht erneut vorschlagen, außer die Person 
   (avg_watch_time in ms). Nach jedem Post auswerten und Erkenntnisse in stil/ eintragen.
 - Vorbilder/fremde Profi-Accounts: `curl -sg ".../17841421648524379?fields=business_discovery.username(NAME){followers_count,media_count,media.limit(20){like_count,comments_count,timestamp,permalink,caption}}"`
   (curl -g wegen der Klammern!).
+- Zweites Konto @nochmal.nachdenken (17841451255756474) gehört zum Projekt ki-videos – Fitness-Reels nie dorthin posten.
 - Limit 100 Posts/Tag. Musik kann per API nicht hinzugefügt werden → wenn Musik gewünscht, in der App posten.
