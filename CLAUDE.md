@@ -34,3 +34,9 @@ Remotion rendern mit `--browser-executable=/opt/pw-browsers/chromium`.
 ## Musik
 Keine unlizenzierte Musik ins Video einbrennen. Auf den Takt des Songs schneiden und Video ohne
 (oder mit Platzhalter-)Ton liefern; den Song fügt die Person in Instagram über die Musikbibliothek hinzu.
+
+## Plugins (Entscheidung 2026-12-13)
+Installiert: claude-code-setup (offiziell, `.claude/settings.json`).
+Bewusst NICHT installiert: Task Observer (zu aufwendig, Gedächtnis läuft über `stil/`),
+claude-mem (Cloud-Sitzung löscht seine Datenbank), Headroom und OmniRoute (nur lokal möglich,
+OmniRoute schickt Daten an Dritte). Nicht erneut vorschlagen, außer die Person fragt.
