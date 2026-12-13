@@ -3,6 +3,7 @@
 Noch auszufüllen – wird aus Antworten und analysierten Reels ergänzt.
 
 ## Themen
+Instagram: @schaubep – Running & Gym, Road to Ultramarathon (Details: stil/profil.md). Reel-Texte auf Englisch.
 Sport, Gym, Laufen, Fitness
 
 ## Zielgruppe
