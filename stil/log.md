@@ -8,3 +8,4 @@
 - 2026-12-13: Neuer Token (System-User „Claude“) mit Statistik-Rechten. Statistiken + Vorbild-Analyse + Upload getestet ✅.
   Erste Zahlen (3 letzte Reels, alle 13.12.): Reichweite 1.150 / 1.021 / 1.131, Aufrufe 1.404 / 1.382 / 1.316,
   Ø Wiedergabe 4,7 s / 4,2 s / 7,1 s, Speicherungen 6 / 1 / 0, Shares 1 / 0 / 6, Likes 90 / 34 / 18, Kommentare 0 / 20 / 0.
+- 2026-12-13: Klarstellung: Vorbilder für @schaubep nur aus Gym/Laufen/Sport. @hintergedanke1 gehört zum KI-Projekt (@nochmal.nachdenken), nicht hierher.
