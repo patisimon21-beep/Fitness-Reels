@@ -46,3 +46,9 @@ Sport, Gym, Laufen, Fitness
   Einstellungen: eleven_multilingual_v2, stability 0.35, style 0.55, Pausen mit <break time="0.7s"/>.
 - Power/Anschrei-Stimme: Modell eleven_v3 (oder eleven_v4), stability 0.0, style 0.8, Regieanweisungen im Text:
   [intense] ... [shouting] SO I STOPPED WAITING! [angry] ... – Großbuchstaben + Ausrufezeichen für Schreien. Kein <break>-Tag in v3.
+
+## Erkenntnisse aus eigenen Zahlen (Audit 13.12.2026, siehe stil/analysen/2026-12-13-audit-eigene-reels.md)
+- Reichweite kommt zu 98 % von Fremden – das klappt. Schwachstelle: nur ~5 % der Profilbesucher folgen.
+- Speicherungen/Shares bringen den Durchbruch (Hit 08.12.: 96× gespeichert, 12k Aufrufe) – Kommentare von Freunden nicht.
+- Ein Reel pro Tag, nie mehrere direkt nacheinander.
+- Generische Frage-Reels („What are your goals?“) floppen (21 % halten die ersten 3 s).
