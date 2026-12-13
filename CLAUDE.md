@@ -1,0 +1,32 @@
+# Fitness-Reels – Anleitung für Claude
+
+Instagram-Kanal über Sport, Gym, Laufen und Fitness. Sprache: Deutsch, locker mit "du".
+Die Person ist kein Entwickler: kurz und einfach erklären, keine Fachbegriffe ohne Erklärung.
+
+## Gedächtnis: immer zuerst lesen
+- `stil/voice.md` – Sprechstil, Zielgruppe, Themen, No-Gos. Gilt für jedes Skript und jede Caption.
+- `stil/analysen/` – je eine Datei pro analysiertem Video (eigene Reels und Vorbilder).
+- `stil/log.md` – was schon gemacht/gepostet wurde.
+
+Die ig-Skills suchen ihre Dateien unter `~/.claude/instagram/`. Diese Sitzung legt dort Links an
+(siehe unten). Lies und schreibe trotzdem immer die Dateien in `stil/`.
+
+## Alles Neue sofort speichern
+Nach jeder neuen Erkenntnis über den Stil, jeder Video-Analyse, jedem fertigen Skript oder Plan:
+1. In die passende Datei unter `stil/` (oder `skripte/`, `plaene/`) schreiben.
+2. Sofort committen und auf `main` pushen (`git push origin HEAD:main`). Nicht nachfragen –
+   die Person hat das ausdrücklich so gewünscht.
+Videodateien selbst nicht committen (zu groß), nur die Analyse als Text.
+
+## Video-Analyse (eigene Reels oder Vorbilder)
+Für jedes hochgeladene Video eine Datei `stil/analysen/JJJJ-MM-TT-kurzname.md` mit:
+Quelle (eigenes / Vorbild), Transkript (Whisper: `scripts/untertitel.py`), Hook, Aufbau und Länge,
+Schnitt-Tempo, Untertitel-Stil (Schrift, Farbe, Position), Musik/Ton, Call-to-Action,
+und was davon übernommen werden soll. Erkenntnisse danach in `stil/voice.md` einarbeiten.
+Fremde Videos nur zur Analyse, nie Material daraus in eigene Reels übernehmen.
+
+## Sitzungsstart
+Wenn `~/.claude/instagram` noch nicht auf `stil/` zeigt:
+`mkdir -p ~/.claude && ln -sfn "$PWD/stil" ~/.claude/instagram`
+Werkzeuge (Remotion, HyperFrames, Whisper, yt-dlp, FFmpeg) installiert das Setup-Skript der Umgebung.
+Remotion rendern mit `--browser-executable=/opt/pw-browsers/chromium`.
