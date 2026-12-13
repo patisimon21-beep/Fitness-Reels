@@ -6,6 +6,10 @@ Werkzeuge und Vorlagen für Instagram-Reels rund um Sport, Gym, Laufen und Fitne
 - `reels/` – Remotion-Projekt (1080×1920, 30 fps). Vorlage in `reels/src/Reel.tsx`.
 - `scripts/untertitel.py` – deutsche Untertitel (.srt) mit Whisper.
 - `scripts/hochformat.sh` – Video mit FFmpeg auf 9:16 zuschneiden.
+- `scripts/freistellen.py` – Person per KI (rembg) freistellen -> Masken-Video
+  (für Text hinter der Person, Silhouetten-Flash, Klon-Effekt).
+- `fonts/` – Schriften (Google Fonts, OFL/Apache): Anton, Bebas Neue (fette Blockschrift),
+  Playfair Display, Cinzel (Serif/Kino), Rubik Glitch, Permanent Marker (Zerfall/handschriftlich).
 
 ## Benutzen
 ```bash

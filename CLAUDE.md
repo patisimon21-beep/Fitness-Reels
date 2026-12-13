@@ -28,5 +28,9 @@ Fremde Videos nur zur Analyse, nie Material daraus in eigene Reels übernehmen.
 ## Sitzungsstart
 Wenn `~/.claude/instagram` noch nicht auf `stil/` zeigt:
 `mkdir -p ~/.claude && ln -sfn "$PWD/stil" ~/.claude/instagram`
-Werkzeuge (Remotion, HyperFrames, Whisper, yt-dlp, FFmpeg) installiert das Setup-Skript der Umgebung.
+Werkzeuge (Remotion, HyperFrames, Whisper, rembg, yt-dlp, FFmpeg) installiert das Setup-Skript der Umgebung.
 Remotion rendern mit `--browser-executable=/opt/pw-browsers/chromium`.
+
+## Musik
+Keine unlizenzierte Musik ins Video einbrennen. Auf den Takt des Songs schneiden und Video ohne
+(oder mit Platzhalter-)Ton liefern; den Song fügt die Person in Instagram über die Musikbibliothek hinzu.
