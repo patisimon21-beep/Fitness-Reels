@@ -42,3 +42,5 @@ Sport, Gym, Laufen, Fitness
 - Feedback Reel 1: Text muss gestochen scharf sein (Remotion immer mit `--image-format=png --crf=12`,
   kein weicher breiter Glow). Effekte nur, wenn sie wirklich sauber aussehen – sonst weglassen.
   Querformat-Clips mit schwarzen Balken wirken schwach; lieber Vollbild 9:16.
+- Stimme: ElevenLabs (Key in Umgebung Default, Header xi-api-key, Gratis-Tarif 10.000 Zeichen/Monat). Kokoro klang zu sehr nach KI.
+  Einstellungen: eleven_multilingual_v2, stability 0.35, style 0.55, Pausen mit <break time="0.7s"/>.
