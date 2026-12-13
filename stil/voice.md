@@ -44,3 +44,5 @@ Sport, Gym, Laufen, Fitness
   Querformat-Clips mit schwarzen Balken wirken schwach; lieber Vollbild 9:16.
 - Stimme: ElevenLabs (Key in Umgebung Default, Header xi-api-key, Gratis-Tarif 10.000 Zeichen/Monat). Kokoro klang zu sehr nach KI.
   Einstellungen: eleven_multilingual_v2, stability 0.35, style 0.55, Pausen mit <break time="0.7s"/>.
+- Power/Anschrei-Stimme: Modell eleven_v3 (oder eleven_v4), stability 0.0, style 0.8, Regieanweisungen im Text:
+  [intense] ... [shouting] SO I STOPPED WAITING! [angry] ... – Großbuchstaben + Ausrufezeichen für Schreien. Kein <break>-Tag in v3.
