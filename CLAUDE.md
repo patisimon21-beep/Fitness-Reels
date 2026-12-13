@@ -48,4 +48,7 @@ OmniRoute schickt Daten an Dritte). Nicht erneut vorschlagen, außer die Person 
   graph.instagram.com funktioniert mit diesem Token NICHT.
 - Lesen: `curl -s "https://graph.facebook.com/v23.0/17841421648524379?fields=username,followers_count,media_count"`,
   Beiträge: `.../17841421648524379/media?fields=id,media_type,timestamp,like_count,comments_count,permalink`.
-- Posten: NIE ohne ausdrückliches OK der Person (Video + Caption vorher zeigen). Upload braucht noch rupload.facebook.com.
+- Posten: `python3 scripts/posten.py video.mp4 caption.txt` lädt nur hoch (unsichtbar, verfällt 24 h);
+  erst mit `--veroeffentlichen` wird gepostet – NUR nach ausdrücklichem OK der Person (Video + Caption vorher zeigen).
+  Upload-Server rupload.facebook.com hat denselben Token (Network secret). Test-Upload am 2026-12-13: FINISHED.
+- Limit 100 Posts/Tag. Musik kann per API nicht hinzugefügt werden → wenn Musik gewünscht, in der App posten.
