@@ -8,8 +8,12 @@ Sport, Gym, Laufen, Fitness
 ## Zielgruppe
 ?
 
-## Wie ich rede
-?
+## Wie ich rede / Was funktioniert (eigene Erfahrung)
+- **Videos mit einer tiefen Message kommen am besten an.** Training ist die Bühne,
+  die Message (Disziplin, Durchhalten, Schmerz, Hoffnung, allein grinden) ist der Inhalt.
+- **Fesselnder Text** ist Pflicht – jedes Wort muss sitzen.
+- **Ab Sekunde 0 muss alles passen: Hook, Musik und Text gleichzeitig.**
+  Kein Intro, kein leerer Anfang, Musik startet im ersten Frame, erstes Wort im ersten Frame.
 
 ## Was ich nie sage / nie mache
 ?
@@ -25,4 +29,6 @@ Sport, Gym, Laufen, Fitness
   neben der Person platziert.
 - Zwei Edit-Modi: (a) schneller Beat-Edit mit Effekten, (b) ruhiger emotionaler Edit mit
   langen Shots, Breitbild-Balken und Lyric-Text.
+- Lyric-Text Variante 2: ein Wort mittig, Serif-Großbuchstaben, Schlüsselwörter rot,
+  am Ende Font-Zerfall (Glitch/handschriftlich).
 - Outro mit Instagram-Logo + Handle.
