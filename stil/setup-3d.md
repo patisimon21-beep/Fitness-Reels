@@ -34,3 +34,10 @@
 - ❌ FreeLLMAPI bewusst NICHT: kein Plugin, sondern ein Server, der Claude durch fremde Gratis-Modelle ersetzt und
   API-Keys von vielen Anbietern braucht. Code würde an diese Anbieter gehen.
 - Alles steht im Setup-Skript der Cloud-Umgebung und wird pro neuer Session neu installiert.
+
+## Nachtrag 2026-12-14 (Reel "3 Plugins")
+- ✅ Unslop (heydamir/unslop, Skill: macht KI-aussehendes UI zu echtem Design)
+- ✅ Agent-Reach 1.6.2 (Panniantong/Agent-Reach, nur lesen: GitHub, YouTube-Untertitel, Reddit, Web ohne Login;
+  Instagram/LinkedIn/X nur mit Login der Person – Login macht sie selbst, Claude fragt nie nach Passwörtern).
+  NIE das PyPI-Paket "agent-reach" installieren (fremdes Projekt). In der Cloud sind viele Seiten gesperrt.
+- Ponytail war schon da.

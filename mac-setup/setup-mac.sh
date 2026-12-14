@@ -24,10 +24,13 @@ VIRTUAL_ENV=~/.reels-venv uv pip install -q faster-whisper "rembg[cpu]" numpy sc
 
 # 4) Claude-Plugins
 [ -d "$P/plugins/TokenEconomizer" ] || git clone -q --depth 1 https://github.com/microsoft/TokenEconomizer.git "$P/plugins/TokenEconomizer"
-for m in "$P/plugins/TokenEconomizer" thedotmack/claude-mem DietrichGebert/ponytail Leonxlnx/taste-skill obra/superpowers-marketplace; do
+for m in "$P/plugins/TokenEconomizer" thedotmack/claude-mem DietrichGebert/ponytail Leonxlnx/taste-skill heydamir/unslop obra/superpowers-marketplace; do
   claude plugin marketplace add "$m" >/dev/null 2>&1; done
-for p in tokeneconomizer@tokeneconomizer claude-mem@thedotmack ponytail@ponytail taste-skill@taste-skill superpowers@superpowers-marketplace; do
+for p in tokeneconomizer@tokeneconomizer claude-mem@thedotmack ponytail@ponytail taste-skill@taste-skill unslop@heydamir superpowers@superpowers-marketplace; do
   claude plugin install "$p" >/dev/null 2>&1 && ok "Plugin $p" || warn "Plugin $p (evtl. schon da / über claude.ai synchronisiert)"; done
+
+# 4b) Agent-Reach (Plattformen lesen: YouTube, Reddit, GitHub, Web; Instagram/LinkedIn nur mit eigenem Login)
+uv tool install https://github.com/Panniantong/Agent-Reach/releases/latest/download/agent-reach.zip >/dev/null 2>&1 && agent-reach setup >/dev/null 2>&1 && ok "Agent-Reach" || warn "Agent-Reach"
 
 # 5) MCP-Server: Blender + FFmpeg (auf dem Mac zusätzlich der Mac-only video-creator/ffmpeg-mcp)
 claude mcp add -s user blender -e DISABLE_TELEMETRY=true -- uvx blender-mcp >/dev/null 2>&1; ok "Blender-MCP"

@@ -9,7 +9,7 @@ ohne nachzufragen, nur kurz ankündigen.** Die Person ist kein Entwickler: einfa
    - Node, Python, uv, ffmpeg, git, gh, **Blender**
    - beide Repos nach `~/Projekte/` + Remotion (`npm install`)
    - Whisper, rembg, yt-dlp
-   - **Plugins:** TokenEconomizer, Claude-Mem, Ponytail, Taste Skill, Superpowers
+   - **Plugins:** TokenEconomizer, Claude-Mem, Ponytail, Taste Skill, Unslop, Superpowers + Agent-Reach
    - **MCPs:** Blender-MCP (Telemetrie aus), FFmpeg-MCP lite + **video-creator/ffmpeg-mcp (nur Mac, in der Cloud ging es nicht)**
    - Chatterbox (Gratis-Stimme), Chat-Sicherung als Stop-Hook
    - Mac-Apps: Cap, AppFlowy

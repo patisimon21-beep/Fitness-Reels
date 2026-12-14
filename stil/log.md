@@ -13,3 +13,4 @@
 
 ## 2026-12-14
 - Person: Lauf-Content bekommt eigenen Stil (Strava-Motion-Vorbild), nicht den Gym-Stil. In voice.md getrennt.
+- Unslop + Agent-Reach installiert (stil/setup-3d.md).
