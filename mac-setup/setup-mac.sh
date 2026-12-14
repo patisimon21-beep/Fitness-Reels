@@ -68,6 +68,9 @@ claude mcp add -s user ffmpeg -- uvx --with "mcp<2" ffmpeg-mcp-lite >/dev/null 2
 # 6) Chatterbox (Gratis-Stimme, läuft auf Apple-Chip schneller)
 uv venv -q --python 3.11 ~/.chatterbox-venv 2>/dev/null; VIRTUAL_ENV=~/.chatterbox-venv uv pip install -q chatterbox-tts && ok "Chatterbox" || warn "Chatterbox"
 
+# 6b) Ruflo (Agenten-Orchestrierung, Version fest; Paket-Scan vor Install: postinstall nur in node_modules/agentdb)
+npm install -g ruflo@3.88.0 >/dev/null 2>&1 && ok "Ruflo 3.88.0" || warn "Ruflo: npm install -g ruflo@3.88.0"
+
 # 7) Mac-Apps aus den Reels (gibt es in der Cloud nicht)
 for c in cap appflowy; do brew install --cask $c >/dev/null 2>&1 && ok "App $c" || warn "App $c: manuell laden (MAC-SETUP.md)"; done
 warn "Manuell: FreeLLMAPI-App + OpenWhispr laden (Links in MAC-SETUP.md)"

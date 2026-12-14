@@ -32,3 +32,5 @@ Stile (bewusst alle verschieden, weil die Abonnenten sonst denselben Rotton/Schn
 Feedback der Person: Zine v1 Sekunde 8 zeigte nur Beine (p1-Foto, Läufer klein) -> p1 NICHT mehr als Hauptmotiv. Bessere Finisher-Fotos: p3 (Medaillen-Porträt, beide lachen) und p4 (beide mit Medaille, Ganzkörper).
 Regeln: keine Musik einbrennen (Person fügt in Instagram hinzu, oder eigene generierte Musik – Higgsfield/Artlist verbunden, noch nicht genutzt); Julie weder nennen noch taggen, vor dem Posten ihr OK; p5/p6/p7 nicht nutzen (Fremde); Caption englisch, Job A (ig-caption).
 Offen: Person wählt Favoriten, dann Caption + erster Kommentar; Posten nur nach ausdrücklichem OK für @schaubep.
+
+- 2026-12-14: Ruflo 3.88.0 global per npm installiert (nach Paket-Scan). Noch nicht eingerichtet (`ruflo init` nicht gelaufen). Details in stil/setup-3d.md.
