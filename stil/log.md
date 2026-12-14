@@ -16,3 +16,7 @@
 - Unslop + Agent-Reach installiert (stil/setup-3d.md).
 - Lauf-Reel v1 gebaut (reels/src/LaufReel.tsx, Daten aus GPX in src/lauf1Data.json): 24 s, Route-Animation, km-Splits (6:09 → 4:04, Negative Split), 2 Clips, Foto, Stats-Karte. Standard-Entscheidungen ohne Antwort der Person: Rot, englische Slogans, keine Stimme (Musik in Instagram). Route ohne Karte, Start/Ende je 300 m abgeschnitten (Privatsphäre). Noch nicht gepostet.
 - 15-Repos-Reel: Video-Plugins + Skills installiert (stil/setup-3d.md).
+
+## 2026-12-14 Sound fürs Lauf-Reel
+earshot (Leonxlnx, MIT) + sfxwright (m4bwav) installiert. 7 Effekte in reels/public/sfx/, Zeitplan in reels/public/sfx/events.txt (19 Ereignisse).
+lauf-ostsee-v2-sfx.mp4 = v1-Bild unverändert + Effekte, -15.8 LUFS. Keine Musik (Song fügt die Person in der App hinzu). NICHT gepostet.
