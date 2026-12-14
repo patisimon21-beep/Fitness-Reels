@@ -30,10 +30,14 @@ npx -y skills add nexu-io/openmotion --skill openmotion -y -g -a claude-code || 
 npx -y skills add vercel-labs/skills --skill find-skills -y -g -a claude-code || true
 uv tool install graphifyy && graphify install || true
 curl -fsSL https://raw.githubusercontent.com/rtk-ai/rtk/refs/heads/master/install.sh | RTK_VERSION=v1.3.0 sh || true
+~/.local/bin/rtk init -g || true
 python3 - <<'PY' || true
 import json,os
 p=os.path.expanduser('~/.claude/settings.json'); d=json.load(open(p)) if os.path.exists(p) else {}
 d.update(model='sonnet', advisorModel='opus'); d.setdefault('env',{}).update(CLAUDE_CODE_SUBAGENT_MODEL='haiku', CLAUDE_CODE_SUBAGENT_MODEL_FORCE='1')
+pre=d.setdefault('hooks',{}).setdefault('PreToolUse',[])
+if os.path.exists(os.path.expanduser('~/.local/bin/rtk')) and not any('rtk hook claude' in json.dumps(x) for x in pre):
+    pre.append({"matcher":"Bash","hooks":[{"type":"command","command":"$HOME/.local/bin/rtk hook claude"}]})
 json.dump(d,open(p,'w'),indent=2)
 PY
 claude plugin marketplace add lemomo-ai/lemo-opuscar || true; claude plugin install lemo-opuscar@lemolab || true
