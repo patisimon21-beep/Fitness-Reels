@@ -66,3 +66,8 @@ Von den 10 war der Rest schon installiert. Neu (Cloud, geprüft: keine Hooks):
 - ✅ Cloud-Setup-Skript und Mac-Setup kennen jetzt: earshot, sfxwright, openmotion, shorts, ffmpeg-usage (ungetestet bis zu einer frischen Sitzung)
 - ❌ Openverse (api.openverse.org) ist in der Cloud gesperrt → keine fertigen Sounds von dort; ginge nur nach Freigabe des Hosts.
 - Regel (Wunsch der Person): alles Installierte sofort überall eintragen (Setup-Skript Cloud + Mac, stil/setup-3d.md, beide Repos).
+
+## 2026-12-14: ZIP "Pozy – Claude Sound Effects" (pozy.ai)
+Inhalt: nur Anleitungen (Install.md, Guide.md, 5 Prompts), kein Programmcode. Die 3 Werkzeuge (earshot, sfxwright, Openverse) sind schon eingerichtet.
+❌ Pozy-Plugin (mcp.pozy.ai, Bezahldienst, Karte nötig, würde Posten übernehmen) bewusst NICHT verbunden: wir posten selbst über die Instagram-API, nur nach ausdrücklichem OK.
+Openverse-Tipp: bei CC BY die Zeile aus dem Feld `attribution` in CREDITS.md + Caption; NC/ND-Dateien meiden.
