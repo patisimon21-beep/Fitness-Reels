@@ -29,6 +29,8 @@ for m in "$P/plugins/TokenEconomizer" thedotmack/claude-mem DietrichGebert/ponyt
 npx -y skills add nexu-io/openmotion --skill openmotion -y -g -a claude-code || true
 npx -y skills add vercel-labs/skills --skill find-skills -y -g -a claude-code || true
 uv tool install graphifyy && graphify install || true
+S=~/skills-src; mkdir -p $S
+git clone -q https://github.com/arjun988/blender-skills $S/blender-skills && git -C $S/blender-skills checkout -q 7b6c2b12b00c9774d4e504f785db32ce9761f250 && cp -rn $S/blender-skills/.claude/skills/* ~/.claude/skills/ || true
 uv tool install "earshot @ git+https://github.com/Leonxlnx/earshot" || true
 npx -y skills add Leonxlnx/earshot -y -g -a claude-code || true
 for p in tokeneconomizer@tokeneconomizer claude-mem@thedotmack ponytail@ponytail taste-skill@taste-skill unslop@heydamir ffmpeg-skill@ffmpeg-skill motion-skills@motion-skills motion-video-director@motion-graphics-skill hyperframes@hyperframes core-skills@hyperframes superpowers@superpowers-marketplace sfxwright@sfxwright; do

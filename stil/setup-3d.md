@@ -80,3 +80,6 @@ OpenRouter ist in der Cloud gesperrt (403), nur Groq läuft. Nicht im Setup-Skri
 - ✅ 2026-12-14 find-skills (vercel-labs/skills, Skill zum Suchen weiterer Skills; Suche läuft über skills.sh, in der Cloud evtl. gesperrt)
 
 - ✅ 2026-12-14 Graphify (Graphify-Labs/graphify, PyPI-Name "graphifyy" mit zwei y; Skill `/graphify .` macht aus Ordnern einen Wissensgraph; Code lokal ohne KI, kein Tracking). `graphify install` setzt KEINE Hooks. Nicht blind andere "graphify"-Pakete installieren.
+
+- ✅ 2026-12-14 Blender Skills (arjun988/blender-skills, MIT, Commit 7b6c2b1; 94 Markdown-Skills, kein Programmcode, nach Scan sauber). Kopiert nach ~/.claude/skills (96 Ordner, keine Namens-Kollision). Nutzen den vorhandenen Blender-MCP. Cloud-Setup + setup-mac.sh eingetragen.
+- ⏳ Lemo-Opuscar (lemomo-ai/lemo-opuscar): noch NICHT installiert, Lizenz erst prüfen (MIT AND CC-BY-NC-4.0 → Teile nur nicht-kommerziell).
