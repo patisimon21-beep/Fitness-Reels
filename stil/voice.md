@@ -64,3 +64,6 @@ Vor jedem Reel klären: Gym- oder Lauf-Reel? Die Stile NICHT mischen.
 - Speicherungen/Shares bringen den Durchbruch (Hit 08.12.: 96× gespeichert, 12k Aufrufe) – Kommentare von Freunden nicht.
 - Ein Reel pro Tag, nie mehrere direkt nacheinander.
 - Generische Frage-Reels („What are your goals?“) floppen (21 % halten die ersten 3 s).
+
+## Halbmarathon/Lauf-Reels: Stil-Regeln (2026-12-14)
+Nicht zweimal denselben Look hintereinander (Rotton, Schnitt). Mehr Action: Schnitt auf Beats, Effekte, großer Text hinter den Läufern, Stop-Motion/Papier-Collage, Kino-Look mit Kapiteln. Nahe Ausschnitte statt Fernaufnahmen; Gesichter sichtbar (nie nur Beine). Fotos aus Originalqualität (720p-Clips werden beim Zoomen weich).

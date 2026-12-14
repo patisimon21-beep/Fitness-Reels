@@ -20,3 +20,15 @@
 ## 2026-12-14 Sound fürs Lauf-Reel
 earshot (Leonxlnx, MIT) + sfxwright (m4bwav) installiert. 7 Effekte in reels/public/sfx/, Zeitplan in reels/public/sfx/events.txt (19 Ereignisse).
 lauf-ostsee-v2-sfx.mp4 = v1-Bild unverändert + Effekte, -15.8 LUFS. Keine Musik (Song fügt die Person in der App hinzu). NICHT gepostet.
+
+## 2026-12-14 – Halbmarathon-Reels (Europalauf, 09.08.2026, 21,2 km, 1:55:17, 5:26 /km, Ø-Puls 147) – NICHT gepostet
+Quellcode: reels/src/HmPop.tsx, HmStyles.tsx, HmStyles2.tsx (Videos/Medien nicht im Git; Originale hat die Person auf dem Handy).
+Stile (bewusst alle verschieden, weil die Abonnenten sonst denselben Rotton/Schnitt sehen):
+- HmPop: Blau + Neongelb, Riesen-Text HINTER den Läufern (Freisteller), RGB-Glitch, Zoom-Punch, Konfetti, Stats-Poster.
+- HmFilm: ruhig, warm, Kino-Balken, Cinzel, Filmkorn. Person: "Film v1" gefiel als Grafik-Richtung -> mehr Cinematic = HmCin.
+- HmZine: Papier-Collage, Stop-Motion 10 fps, Schwarz/Gelb. Person: "cool geschnitten, aber muss noch mehr" -> HmZine2.
+- HmHud: Lauf-Computer, Cyan/Grün, Live-Daten aus der GPX.
+- Runde 2: HmZine2 (10 Seiten, Clips als Polaroids, Marker-Route, Laufband), HmCin (Zeitlupe, Kapitel I-III, Untertitel, Teal/Orange), HmCineZine (Kino-Look + Papier-Streifen hinter den Läufern).
+Feedback der Person: Zine v1 Sekunde 8 zeigte nur Beine (p1-Foto, Läufer klein) -> p1 NICHT mehr als Hauptmotiv. Bessere Finisher-Fotos: p3 (Medaillen-Porträt, beide lachen) und p4 (beide mit Medaille, Ganzkörper).
+Regeln: keine Musik einbrennen (Person fügt in Instagram hinzu, oder eigene generierte Musik – Higgsfield/Artlist verbunden, noch nicht genutzt); Julie weder nennen noch taggen, vor dem Posten ihr OK; p5/p6/p7 nicht nutzen (Fremde); Caption englisch, Job A (ig-caption).
+Offen: Person wählt Favoriten, dann Caption + erster Kommentar; Posten nur nach ausdrücklichem OK für @schaubep.
