@@ -1,4 +1,5 @@
 import {Composition} from 'remotion';
+import {GymCut, GYM_FRAMES} from './GymCut';
 import {SveaCinema, SveaBeat, SveaNoir, S1_FRAMES, S2_FRAMES, S3_FRAMES} from './Svea';
 import {Reel} from './Reel';
 import {NobodyCame} from './NobodyCame';
@@ -12,6 +13,7 @@ import {LaufReel, LAUF_FRAMES} from './LaufReel';
 
 export const Root = () => (
   <>
+  <Composition id="GymCut" component={GymCut} durationInFrames={GYM_FRAMES} fps={24} width={1080} height={1920} />
   <Composition id="SveaCinema" component={SveaCinema} durationInFrames={S1_FRAMES} fps={24} width={1080} height={1920} />
   <Composition id="SveaBeat" component={SveaBeat} durationInFrames={S2_FRAMES} fps={24} width={1080} height={1920} />
   <Composition id="SveaNoir" component={SveaNoir} durationInFrames={S3_FRAMES} fps={24} width={1080} height={1920} />
