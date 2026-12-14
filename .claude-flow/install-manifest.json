@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "cliVersion": "3.88.0",
+  "createdAt": "2026-12-14T19:30:44.547Z",
+  "files": [
+    {
+      "path": ".claude-flow/.gitignore",
+      "sha256": "35f419269e68db4e19e59cfb3161e73d76ef441a6dd55a45508df5911e4fda30"
+    },
+    {
+      "path": ".claude-flow/CAPABILITIES.md",
+      "sha256": "9d4ad838018ae3426a24624ddca1a94bef23982cfbb2198dae2eaf8f423a9fe9"
+    },
+    {
+      "path": ".claude-flow/config.yaml",
+      "sha256": "9712c7123249fc2d3517d781403b2cd7cab87ada1bca9d209b014018cc55b7de"
+    }
+  ]
+}

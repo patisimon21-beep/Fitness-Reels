@@ -34,3 +34,5 @@ Regeln: keine Musik einbrennen (Person fügt in Instagram hinzu, oder eigene gen
 Offen: Person wählt Favoriten, dann Caption + erster Kommentar; Posten nur nach ausdrücklichem OK für @schaubep.
 
 - 2026-12-14: Ruflo 3.88.0 global per npm installiert (nach Paket-Scan). Noch nicht eingerichtet (`ruflo init` nicht gelaufen). Details in stil/setup-3d.md.
+
+- 2026-12-14: Ruflo im Repo fitness-reels eingerichtet (nur Laufzeit-Konfiguration, ohne Plugins und ohne globale Änderungen). Plugins bewusst aus, bis sie gescannt sind. Details in stil/setup-3d.md.
