@@ -27,6 +27,7 @@ VIRTUAL_ENV=~/.reels-venv uv pip install -q faster-whisper "rembg[cpu]" numpy sc
 for m in "$P/plugins/TokenEconomizer" thedotmack/claude-mem DietrichGebert/ponytail Leonxlnx/taste-skill heydamir/unslop kajisho5/ffmpeg-skill iart-ai/motion-skills mattypark/Motion-graphics-skill heygen-com/hyperframes obra/superpowers-marketplace m4bwav/sfxwright; do
   claude plugin marketplace add "$m" >/dev/null 2>&1; done
 npx -y skills add nexu-io/openmotion --skill openmotion -y -g -a claude-code || true
+npx -y skills add vercel-labs/skills --skill find-skills -y -g -a claude-code || true
 uv tool install "earshot @ git+https://github.com/Leonxlnx/earshot" || true
 npx -y skills add Leonxlnx/earshot -y -g -a claude-code || true
 for p in tokeneconomizer@tokeneconomizer claude-mem@thedotmack ponytail@ponytail taste-skill@taste-skill unslop@heydamir ffmpeg-skill@ffmpeg-skill motion-skills@motion-skills motion-video-director@motion-graphics-skill hyperframes@hyperframes core-skills@hyperframes superpowers@superpowers-marketplace sfxwright@sfxwright; do

@@ -76,3 +76,5 @@ Openverse-Tipp: bei CC BY die Zeile aus dem Feld `attribution` in CREDITS.md + C
 Groq-Schlüssel als Network secret (api.groq.com) gespeichert. Server starten: `cd /home/user/plugins/freellmapi/server && (set -a; . /root/.freellmapi/env; set +a; PORT=3001 HOST=127.0.0.1 nohup node dist/index.js &)`.
 Zugangsschlüssel: Login über /api/auth/login (Daten in /root/.freellmapi/config.json), dann GET /api/settings/api-key. Test: POST /v1/chat/completions → 200, Antwort von Groq-Modell (gpt-oss-safeguard-20b). Zugangsschlüssel NIE in ein Repo oder den Chat schreiben.
 OpenRouter ist in der Cloud gesperrt (403), nur Groq läuft. Nicht im Setup-Skript.
+
+- ✅ 2026-12-14 find-skills (vercel-labs/skills, Skill zum Suchen weiterer Skills; Suche läuft über skills.sh, in der Cloud evtl. gesperrt)
