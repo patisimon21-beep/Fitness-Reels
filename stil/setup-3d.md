@@ -60,3 +60,9 @@ Von den 10 war der Rest schon installiert. Neu (Cloud, geprüft: keine Hooks):
 - ✅ ychoi-kr/claude-ffmpeg-skill → Skill `ffmpeg-usage`
 - ✅ nexu-io/openmotion → nur der Skill `openmotion`. Der gehostete Cloud-MCP (OAuth, Daten gehen an deren Server) ist NICHT verbunden – nur mit ausdrücklichem OK.
 - 🍎 Ghost Editor weiter nur auf dem Mac. Noch nichts an einem echten Video getestet.
+
+## Nachtrag 2026-12-14: Sound
+- ✅ earshot (Leonxlnx, MIT; Soundeffekte aus Text; nur von GitHub installieren, PyPI-Name gehört einem anderen) + sfxwright (m4bwav, Plugin)
+- ✅ Cloud-Setup-Skript und Mac-Setup kennen jetzt: earshot, sfxwright, openmotion, shorts, ffmpeg-usage (ungetestet bis zu einer frischen Sitzung)
+- ❌ Openverse (api.openverse.org) ist in der Cloud gesperrt → keine fertigen Sounds von dort; ginge nur nach Freigabe des Hosts.
+- Regel (Wunsch der Person): alles Installierte sofort überall eintragen (Setup-Skript Cloud + Mac, stil/setup-3d.md, beide Repos).
