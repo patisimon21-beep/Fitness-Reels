@@ -78,3 +78,5 @@ Zugangsschlüssel: Login über /api/auth/login (Daten in /root/.freellmapi/confi
 OpenRouter ist in der Cloud gesperrt (403), nur Groq läuft. Nicht im Setup-Skript.
 
 - ✅ 2026-12-14 find-skills (vercel-labs/skills, Skill zum Suchen weiterer Skills; Suche läuft über skills.sh, in der Cloud evtl. gesperrt)
+
+- ✅ 2026-12-14 Graphify (Graphify-Labs/graphify, PyPI-Name "graphifyy" mit zwei y; Skill `/graphify .` macht aus Ordnern einen Wissensgraph; Code lokal ohne KI, kein Tracking). `graphify install` setzt KEINE Hooks. Nicht blind andere "graphify"-Pakete installieren.
