@@ -8,7 +8,7 @@ Quelle: Dropbox `/Gym/Svea/Gym Neu` (24 Dateien). Die Originale wurden nur geles
 - `IMG_2027.MOV` (9,5 s) ist ein Ausschnitt von `IMG_2027 (1).MOV` (18 s), 19 von 19 Frames gleich. Nur die längere Datei wird verwendet.
 - Übrig: 22 eindeutige Quellen. Die ähnlichen Gruppen (Laufband, Sitz-Rücken) sind verschiedene Aufnahmen.
 
-## Reels (je 1080×1920, 30 fps, unter 15 s, ohne Text, ohne Musik)
+## Reels (je 1080×1920, 30 fps, unter 15 s, ohne Text)
 | Reel | Länge | Quellen | Effekte |
 |---|---|---|---|
 | Reel_01 | 14,5 s | IMG_1911, IMG_1913 (Freistellung), IMG_1909 (Hintergrund: leere Halle), IMG_1917, IMG_1957 | Hook, Freistellung mit Slide-Übergang, Zoom, harter Schnitt |
@@ -18,7 +18,7 @@ Quelle: Dropbox `/Gym/Svea/Gym Neu` (24 Dateien). Die Originale wurden nur geles
 Jeder Clip kommt nur in einem Reel vor (siehe `manifest.json`, geprüft mit `check_manifest.py`).
 
 ## Ton
-Keine Musik. Die Soundeffekte (Impact am Start, Whoosh je Übergang) sind selbst erzeugt, ohne fremde Lizenz.
+Musik: bisheriger Track `reels/public/hm/musik.mp3` (Higgsfield, 120 BPM, freigegeben, Lizenz noch ungeprüft). Ab Sekunde 10 des Tracks, damit der Drop bei etwa 6 s im Video liegt, mit Ausblendung. Dazu die selbst erzeugten Soundeffekte (Impact am Start, Whoosh je Übergang). Die Musik ist für alle drei Reels gleich.
 
 ## Freistellung
 MediaPipe-Segmentierung (Modell `selfie_multiclass_256x256`), zeitlich geglättet und leicht weichgezeichnet. Getestet an IMG_1913 (gut), IMG_1957 (brauchbar), IMG_1949 (Person am Bildrand, schlecht; nicht verwendet).
@@ -34,7 +34,7 @@ MediaPipe-Segmentierung (Modell `selfie_multiclass_256x256`), zeitlich geglätte
 - Noch offen: Cloud-Setup-Skript und `mac-setup/setup-mac.sh` sind noch nicht ergänzt.
 
 ## Offen
-- Musik: keine. Vorhandener Track (`hm/musik.mp3`) oder neue Tracks nach Freigabe?
-- Dropbox-Upload in `/Gym/Svea/Gym Neu – Fertige Reels`: noch nicht gemacht, braucht Freigabe.
+- Dropbox: Ordner `/Gym/Svea/Gym Neu – Fertige Reels` ist angelegt, aber leer. Der Dropbox-Connector kann keine Dateien hochladen (put_file ist in dieser Umgebung nicht verfügbar).
+- Musik: Lizenz des Higgsfield-Tracks ist noch nicht geprüft. Für eigene Tracks bräuchte es Freigabe und Credits.
 - Personen im Material: Der Mann in den Clips ist nicht eindeutig der Nutzer. Vor einer Veröffentlichung klären.
 - Nichts gepostet.
