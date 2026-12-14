@@ -68,11 +68,11 @@ export const GymCut: React.FC = () => {
         <V at={s(7)} dur={s(1)} srcAt={52.6} rate={4} />
         {/* 8-12 Rudern: weit / nah im Takt, einmal mit Bewegungsspur */}
         <V at={s(8)} dur={s(1)} srcAt={76.0} />
-        <V at={s(9)} dur={s(1)} srcAt={79.0} z0={1.75} z1={1.85} ox="38% 70%" />
+        <V at={s(9)} dur={s(1)} srcAt={79.0} z0={1.45} z1={1.52} ox="38% 70%" />
         <V at={s(10)} dur={s(1)} srcAt={82.0} />
         <V at={s(10)} dur={s(1)} srcAt={82.0 - 5 / 24} blend style={{opacity: 0.6}} />
         <V at={s(10)} dur={s(1)} srcAt={82.0 - 10 / 24} blend style={{opacity: 0.35}} />
-        <V at={s(11)} dur={s(1)} srcAt={85.0} z0={2.1} z1={2.25} ox="36% 62%" />
+        <V at={s(11)} dur={s(1)} srcAt={85.0} z0={1.6} z1={1.68} ox="36% 62%" />
         {/* 12-14 Satz vorbei, Blick zur Kamera */}
         <V at={s(12)} dur={s(2)} srcAt={105.6} z0={1.0} z1={1.08} ox="55% 45%" />
         {/* 14-16 steht auf, laeuft zur Kamera, verdeckt die Linse */}
@@ -84,12 +84,12 @@ export const GymCut: React.FC = () => {
       {/* Titel wie in den Vorbildern: fett + kursiv klein */}
       <AbsoluteFill style={{opacity: Math.min(cl(f, 8, 18), 1 - cl(f, s(1.75), s(2))), alignItems: 'center', justifyContent: 'center', color: '#fff', top: -120}}>
         <div style={{display: 'flex', alignItems: 'center', gap: 18}}>
-          <div style={{fontFamily: 'Inter', fontWeight: 800, fontSize: 190, lineHeight: 1, letterSpacing: -6}}>1</div>
-          <div><div style={{fontFamily: 'Inter', fontWeight: 800, fontSize: 84, lineHeight: 0.95, letterSpacing: -3}}>Take.<br />No cuts?</div></div>
+          <div style={{fontFamily: 'Inter', fontWeight: 800, fontSize: 230, lineHeight: 1, letterSpacing: -6}}>1</div>
+          <div><div style={{fontFamily: 'Inter', fontWeight: 800, fontSize: 100, lineHeight: 0.95, letterSpacing: -3}}>Take.<br />No cuts?</div></div>
         </div>
         <div style={{fontFamily: 'Liberation Serif', fontStyle: 'italic', fontSize: 44, marginTop: 10}}>back day, late session</div>
       </AbsoluteFill>
-      <AbsoluteFill style={{opacity: Math.min(cl(f, s(12.3), s(12.7)), 1 - cl(f, s(13.7), s(14))), alignItems: 'center', justifyContent: 'flex-end', paddingBottom: 380, color: '#fff'}}>
+      <AbsoluteFill style={{opacity: Math.min(cl(f, s(12.3), s(12.7)), 1 - cl(f, s(13.7), s(14))), alignItems: 'flex-start', justifyContent: 'center', paddingLeft: 90, color: '#fff'}}>
         <div style={{fontFamily: 'Liberation Serif', fontStyle: 'italic', fontSize: 54, textShadow: '0 2px 24px #000'}}>set done.</div>
       </AbsoluteFill>
       {/* Abspann auf Schwarz */}
