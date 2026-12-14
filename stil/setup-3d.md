@@ -41,3 +41,14 @@
   Instagram/LinkedIn/X nur mit Login der Person – Login macht sie selbst, Claude fragt nie nach Passwörtern).
   NIE das PyPI-Paket "agent-reach" installieren (fremdes Projekt). In der Cloud sind viele Seiten gesperrt.
 - Ponytail war schon da.
+
+## Nachtrag 2026-12-14: "15 Repos"-Reel (Turn Claude into a Video Editor)
+Installiert (Cloud, geprüft: keine Hooks, keine versteckten Downloads):
+- ✅ ffmpeg-skill (kajisho5), ✅ motion-skills (iart-ai; 19 weitere Themen-Bundles optional, z. B. tiktok-video-skills, explainer-video-skills),
+  ✅ motion-video-director (mattypark/Motion-graphics-skill = das Plugin, das am Anfang gesucht wurde), ✅ HyperFrames + core-skills (heygen-com)
+- ✅ Skills: Barty-Bart/motion-graphics (Erklärvideos), cloudai-x/threejs-skills, OpenAEC-Foundation/Three.js-Claude-Skill-Package (24 Skills, früher "impertio-studio")
+- ✅ yt-dlp 2026.12.12; Whisper: faster-whisper ist schon da (gleiche Modelle, schneller) → openai/whisper nicht doppelt installiert
+- 📥 Nur geklont (Referenz in /home/user/plugins/video15): LPengYang/MotionClone, Bujiazi/MotionClone (KI-Modell, braucht NVIDIA-Grafikkarte + große Modelle → in der Cloud nicht lauffähig),
+  zhuyansen/awesome-claude-video-skills (nur eine Link-Liste)
+- 🍎 Auf den MacBook verschoben: kurbaitaev/ghost-editor (Screenshot schrieb "kurbaltaev"; läuft nur auf Apple-Silicon-Mac, ~4 GB) → steht im Mac-Setup
+- ❌ Nicht auffindbar: ychol-kr/claude-ffmpeg-skill, agncidaniel/claude-shorts (gibt es unter dem Namen nicht auf GitHub; Ähnliches nicht blind installiert)

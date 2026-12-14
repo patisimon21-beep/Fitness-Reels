@@ -15,3 +15,4 @@
 - Person: Lauf-Content bekommt eigenen Stil (Strava-Motion-Vorbild), nicht den Gym-Stil. In voice.md getrennt.
 - Unslop + Agent-Reach installiert (stil/setup-3d.md).
 - Lauf-Reel v1 gebaut (reels/src/LaufReel.tsx, Daten aus GPX in src/lauf1Data.json): 24 s, Route-Animation, km-Splits (6:09 → 4:04, Negative Split), 2 Clips, Foto, Stats-Karte. Standard-Entscheidungen ohne Antwort der Person: Rot, englische Slogans, keine Stimme (Musik in Instagram). Route ohne Karte, Start/Ende je 300 m abgeschnitten (Privatsphäre). Noch nicht gepostet.
+- 15-Repos-Reel: Video-Plugins + Skills installiert (stil/setup-3d.md).

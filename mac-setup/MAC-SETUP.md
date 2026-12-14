@@ -13,6 +13,8 @@ ohne nachzufragen, nur kurz ankündigen.** Die Person ist kein Entwickler: einfa
    - **MCPs:** Blender-MCP (Telemetrie aus), FFmpeg-MCP lite + **video-creator/ffmpeg-mcp (nur Mac, in der Cloud ging es nicht)**
    - Chatterbox (Gratis-Stimme), Chat-Sicherung als Stop-Hook
    - Mac-Apps: Cap, AppFlowy
+   - Video-Plugins (Reel "15 Repos"): ffmpeg-skill, motion-skills, motion-video-director, HyperFrames, Three.js-Skills, Motion-Graphics-Skills
+   - **Ghost Editor** (kurbaitaev/ghost-editor, nur Apple-Silicon-Mac): nach dem Skript `~/.claude/skills/ghost-editor/docs/INSTALL.md` lesen und ausführen
 3. Danach mit der Person (Klick-Schritte, die nur sie machen kann):
    - **Blender-Add-on aktivieren:** Blender öffnen → Einstellungen → Add-ons → „MCP for Blender“ anhaken.
      In der 3D-Ansicht `N` → Tab „MCP for Blender“ → „Start MCP Server“. Dann Claude neu starten.
