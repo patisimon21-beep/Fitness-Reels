@@ -15,6 +15,7 @@ Schlüssel kommen auf dem Mac aus `~/.config/reels/keys.env` (GEMINI_API_KEY, EL
   `stil/log.md` bzw. `stil/setup-3d.md` festhalten. Ki-Videos ist ÖFFENTLICH → Privates nur hier ablegen.
 
 ## Gedächtnis: immer zuerst lesen
+- **Gym-Reel und Lauf-Reel haben verschiedene Stile** (siehe `stil/voice.md`) – vorher klären, welches es ist.
 - `stil/voice.md` – Sprechstil, Zielgruppe, Themen, No-Gos. Gilt für jedes Skript und jede Caption.
 - `stil/analysen/` – je eine Datei pro analysiertem Video (eigene Reels und Vorbilder).
 - `stil/log.md` – was schon gemacht/gepostet wurde.
@@ -47,10 +48,9 @@ Keine unlizenzierte Musik ins Video einbrennen. Auf den Takt des Songs schneiden
 (oder mit Platzhalter-)Ton liefern; den Song fügt die Person in Instagram über die Musikbibliothek hinzu.
 
 ## Plugins (Entscheidung 2026-12-13)
-Installiert: claude-code-setup (offiziell, `.claude/settings.json`).
-Bewusst NICHT installiert: Task Observer (zu aufwendig, Gedächtnis läuft über `stil/`),
-claude-mem (Cloud-Sitzung löscht seine Datenbank), Headroom und OmniRoute (nur lokal möglich,
-OmniRoute schickt Daten an Dritte). Nicht erneut vorschlagen, außer die Person fragt.
+Installiert: claude-code-setup (offiziell, `.claude/settings.json`). Seit 2026-12-13 auf Wunsch der Person zusätzlich
+TokenEconomizer, Claude-Mem, Ponytail, Taste Skill, Superpowers + Blender-/FFmpeg-MCP (Details stil/setup-3d.md).
+Bewusst NICHT: Task Observer, Headroom, OmniRoute. Nicht erneut vorschlagen, außer die Person fragt.
 
 ## Instagram API (verbunden 2026-12-13)
 - Konto @schaubep, Instagram-Konto-ID `17841421648524379`.

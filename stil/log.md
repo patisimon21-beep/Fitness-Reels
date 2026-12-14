@@ -10,3 +10,6 @@
   Ø Wiedergabe 4,7 s / 4,2 s / 7,1 s, Speicherungen 6 / 1 / 0, Shares 1 / 0 / 6, Likes 90 / 34 / 18, Kommentare 0 / 20 / 0.
 - 2026-12-13: Klarstellung: Vorbilder für @schaubep nur aus Gym/Laufen/Sport. @hintergedanke1 gehört zum KI-Projekt (@nochmal.nachdenken), nicht hierher.
 - 2026-12-13: Audit aller 12 Reels per API (stil/analysen/2026-12-13-audit-eigene-reels.md).
+
+## 2026-12-14
+- Person: Lauf-Content bekommt eigenen Stil (Strava-Motion-Vorbild), nicht den Gym-Stil. In voice.md getrennt.

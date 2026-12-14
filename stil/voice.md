@@ -19,8 +19,20 @@ Sport, Gym, Laufen, Fitness
 ## Was ich nie sage / nie mache
 ?
 
-## Look der Videos (Untertitel, Farben, Schnitt)
-(aus Vorbildern, siehe stil/analysen/)
+## ZWEI getrennte Stile: Gym ≠ Laufen (Wunsch der Person, 2026-12-14)
+Vor jedem Reel klären: Gym- oder Lauf-Reel? Die Stile NICHT mischen.
+
+### Lauf-Stil (Vorbild: stil/analysen/2026-12-14-vorbild-strava-motion.md)
+- Clean, modern, "Tech"-Motion-Graphic statt düster/grungy. Daten im Mittelpunkt:
+  echte Route (GPX) als leuchtende Linie, Punkt läuft sie ab, km/Pace/Zeit zählen hoch, Karten mit Stats.
+- Schwarz + EINE Akzentfarbe (Rot) mit Glow, Partikel, ständige sanfte Bewegung, Übergänge über Formen
+  (Kreis wächst zur Vollfläche, Linie wird Logo) statt harter Beat-Cuts.
+- Moderne Sans-Serif (klar, fett), Zwei-Wort-Slogans mit einem roten Wort ("Go **further**.", "Personal **best**.").
+  KEIN Cinzel/Lyric-Look, keine Gym-Glitches, kein Klon-Effekt.
+- Eigene Lauf-Clips kurz dazwischen. Optional fertige Animation am Laptop/Handy abfilmen ("echt"-Effekt).
+- Keine fremden Markenlogos (kein Strava-Logo).
+
+### Gym-Stil (alles darunter gilt NUR für Gym-Reels)
 - Dunkle, entsättigte Gym-Ästhetik, viel Kontrast, eine Akzentfarbe (z. B. Rot).
 - Schnitte auf den Beat, 0,5–1 s pro Shot; Musik statt Sprache möglich.
 - Lieblingseffekte: Klon-Effekt (mehrere Ichs, Stativ!), Text hinter der Person,
