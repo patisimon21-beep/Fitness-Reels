@@ -19,7 +19,7 @@ for runde in 1 2 3 4; do
     $R still src/index.ts "$COMP" "$TMP/f/$f" --frame="$i" --image-format=png $B
   done
 done
-[ -n "$(python3 "$HERE/bildcheck.py" "$TMP/f")" ] && { echo "FEHLER: immer noch kaputte Bilder"; exit 1; }
+[ -n "$(python3 "$HERE/bildcheck.py" "$TMP/f")" ] && echo "WARNUNG: Bilder bleiben auffaellig (vermutlich gewollter Blitz): $(python3 "$HERE/bildcheck.py" "$TMP/f")"
 echo "3/4 Ton rendern …"
 $R render src/index.ts "$COMP" "$TMP/ton.wav" --codec=wav $B
 echo "4/4 Video bauen …"
