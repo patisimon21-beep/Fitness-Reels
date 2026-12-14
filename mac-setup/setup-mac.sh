@@ -29,6 +29,7 @@ for m in "$P/plugins/TokenEconomizer" thedotmack/claude-mem DietrichGebert/ponyt
 npx -y skills add nexu-io/openmotion --skill openmotion -y -g -a claude-code || true
 npx -y skills add vercel-labs/skills --skill find-skills -y -g -a claude-code || true
 uv tool install graphifyy && graphify install || true
+curl -fsSL https://raw.githubusercontent.com/rtk-ai/rtk/refs/heads/master/install.sh | RTK_VERSION=v1.3.0 sh || true
 python3 - <<'PY' || true
 import json,os
 p=os.path.expanduser('~/.claude/settings.json'); d=json.load(open(p)) if os.path.exists(p) else {}
