@@ -51,4 +51,12 @@ Installiert (Cloud, geprüft: keine Hooks, keine versteckten Downloads):
 - 📥 Nur geklont (Referenz in /home/user/plugins/video15): LPengYang/MotionClone, Bujiazi/MotionClone (KI-Modell, braucht NVIDIA-Grafikkarte + große Modelle → in der Cloud nicht lauffähig),
   zhuyansen/awesome-claude-video-skills (nur eine Link-Liste)
 - 🍎 Auf den MacBook verschoben: kurbaitaev/ghost-editor (Screenshot schrieb "kurbaltaev"; läuft nur auf Apple-Silicon-Mac, ~4 GB) → steht im Mac-Setup
-- ❌ Nicht auffindbar: ychol-kr/claude-ffmpeg-skill, agncidaniel/claude-shorts (gibt es unter dem Namen nicht auf GitHub; Ähnliches nicht blind installiert)
+- ✅ Später gefunden (Namen im Screenshot falsch gelesen): ychoi-kr/claude-ffmpeg-skill, AgriciDaniel/claude-shorts – siehe Nachtrag unten
+
+## Nachtrag 2026-12-14: "10 free GitHub repos" (@maxjohnscn)
+Reel: Ghost Editor, FFmpeg Skill, Claude Shorts, OpenMotion, Motion Skills, yt-dlp, Whisper, Three.js Skills, HyperFrames, Awesome Video Skills.
+Von den 10 war der Rest schon installiert. Neu (Cloud, geprüft: keine Hooks):
+- ✅ AgriciDaniel/claude-shorts → Skill `shorts` (langes Video → beste Momente → vertikale Clips; nutzt faster-whisper + Remotion; `bash setup.sh` für Abhängigkeiten NICHT gelaufen, Pytorch-Host gesperrt)
+- ✅ ychoi-kr/claude-ffmpeg-skill → Skill `ffmpeg-usage`
+- ✅ nexu-io/openmotion → nur der Skill `openmotion`. Der gehostete Cloud-MCP (OAuth, Daten gehen an deren Server) ist NICHT verbunden – nur mit ausdrücklichem OK.
+- 🍎 Ghost Editor weiter nur auf dem Mac. Noch nichts an einem echten Video getestet.

@@ -26,6 +26,7 @@ VIRTUAL_ENV=~/.reels-venv uv pip install -q faster-whisper "rembg[cpu]" numpy sc
 [ -d "$P/plugins/TokenEconomizer" ] || git clone -q --depth 1 https://github.com/microsoft/TokenEconomizer.git "$P/plugins/TokenEconomizer"
 for m in "$P/plugins/TokenEconomizer" thedotmack/claude-mem DietrichGebert/ponytail Leonxlnx/taste-skill heydamir/unslop kajisho5/ffmpeg-skill iart-ai/motion-skills mattypark/Motion-graphics-skill heygen-com/hyperframes obra/superpowers-marketplace; do
   claude plugin marketplace add "$m" >/dev/null 2>&1; done
+npx -y skills add nexu-io/openmotion --skill openmotion -y -g -a claude-code || true
 for p in tokeneconomizer@tokeneconomizer claude-mem@thedotmack ponytail@ponytail taste-skill@taste-skill unslop@heydamir ffmpeg-skill@ffmpeg-skill motion-skills@motion-skills motion-video-director@motion-graphics-skill hyperframes@hyperframes core-skills@hyperframes superpowers@superpowers-marketplace; do
   claude plugin install "$p" >/dev/null 2>&1 && ok "Plugin $p" || warn "Plugin $p (evtl. schon da / über claude.ai synchronisiert)"; done
 
