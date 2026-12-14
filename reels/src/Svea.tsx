@@ -96,36 +96,25 @@ export const SveaBeat: React.FC = () => {
   );
 };
 
-// ---------- Stil 3: NOIR (Schwarz-Weiss, nur das Pink bleibt; Rahmen, Kamera-Daten, dreigeteiltes Bild)
+// ---------- Stil 3: NOIR (Schwarz-Weiss mit hartem Kontrast, Pink nur in der Grafik; Rahmen und Kamera-Daten)
 export const S3_FRAMES = s(14);
-const Band: React.FC<{src: string; at: number; srcAt: number; row: number; y: number; z?: number}> = ({src, at, srcAt, row, y, z = 1}) => {
-  const f = useCurrentFrame() - at;
-  if (f < 0) return null;
-  const inn = cl(f, 0, 7, Easing.out(Easing.cubic));
-  return (
-    <div style={{position: 'absolute', left: 0, top: 44 + row * 614, width: 1080, height: 604, overflow: 'hidden', clipPath: `inset(0 ${(1 - inn) * 100}% 0 0)`}}>
-      <Sequence from={at} layout="none"><OffthreadVideo muted src={staticFile(`svea/${src}_bw.mp4`)} startFrom={s(srcAt)} style={{position: 'absolute', left: 0, top: -y * z, width: 1080 * z, height: 1920 * z, marginLeft: -(z - 1) * 540, transform: `scale(${1 + 0.04 * (f / s(4))})`}} /></Sequence>
-    </div>
-  );
-};
 export const SveaNoir: React.FC = () => {
   const f = useCurrentFrame();
   const tc = (n: number) => String(Math.floor(n)).padStart(2, '0');
-  const cutsN = [s(2), s(6), s(8), s(10)];
+  const cutsN = [s(2), s(4), s(6), s(8), s(10)];
   const lf = Math.min(...cutsN.map((c) => (f >= c ? f - c : 999)));
   const mono: React.CSSProperties = {fontFamily: 'JetBrainsMono', fontSize: 26, letterSpacing: 3, color: '#fff'};
   return (
     <AbsoluteFill style={{background: '#000'}}>
       <FontsS />
-      <Clip src="c_bw" at={0} dur={s(2)} srcAt={14.4} z0={1.1} z1={1.0} />
-      {f >= s(2) && f < s(6) && <AbsoluteFill style={{background: '#000'}}>
-        <Band src="c" at={s(2)} srcAt={8.6} row={0} y={470} />
-        <Band src="a" at={s(2.5)} srcAt={16.4} row={1} y={1090} />
-        <Band src="b" at={s(3)} srcAt={1.8} row={2} y={330} />
-      </AbsoluteFill>}
-      <Clip src="a_bw" at={s(6)} dur={s(2)} srcAt={9.6} punch z0={1.02} z1={1.06} ox="50% 60%" />
-      <Clip src="c_bw" at={s(8)} dur={s(2)} srcAt={9.8} punch z0={1.02} z1={1.06} ox="50% 40%" />
-      <Clip src="c_bw" at={s(10)} dur={s(4)} srcAt={12.1} punch z0={1.0} z1={1.06} />
+      <AbsoluteFill style={{filter: 'grayscale(1) contrast(1.3) brightness(1.08)'}}>
+      <Clip src="c" at={0} dur={s(2)} srcAt={14.4} z0={1.1} z1={1.0} />
+      <Clip src="a" at={s(2)} dur={s(2)} srcAt={6.2} punch z0={1.02} z1={1.06} ox="40% 55%" />
+      <Clip src="b" at={s(4)} dur={s(2)} srcAt={1.8} punch z0={1.02} z1={1.06} ox="50% 40%" style={{filter: 'brightness(1.5)'}} />
+      <Clip src="a" at={s(6)} dur={s(2)} srcAt={9.6} punch z0={1.02} z1={1.06} ox="50% 60%" />
+      <Clip src="c" at={s(8)} dur={s(2)} srcAt={9.8} punch z0={1.02} z1={1.06} ox="50% 40%" />
+      <Clip src="c" at={s(10)} dur={s(4)} srcAt={12.1} punch z0={1.0} z1={1.06} />
+      </AbsoluteFill>
       <AbsoluteFill style={{background: '#fff', opacity: 0.5 * Math.exp(-lf / 1.4)}} />
       <AbsoluteFill style={{background: 'radial-gradient(ellipse at 50% 45%, transparent 50%, rgba(0,0,0,0.5) 100%)'}} />
       {/* Rahmen + Kamera-Daten */}
