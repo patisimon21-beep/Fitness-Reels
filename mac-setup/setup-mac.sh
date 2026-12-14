@@ -29,6 +29,7 @@ for m in "$P/plugins/TokenEconomizer" thedotmack/claude-mem DietrichGebert/ponyt
 npx -y skills add nexu-io/openmotion --skill openmotion -y -g -a claude-code || true
 npx -y skills add vercel-labs/skills --skill find-skills -y -g -a claude-code || true
 uv tool install graphifyy && graphify install || true
+claude plugin marketplace add lemomo-ai/lemo-opuscar || true; claude plugin install lemo-opuscar@lemolab || true
 S=~/skills-src; mkdir -p $S
 git clone -q https://github.com/arjun988/blender-skills $S/blender-skills && git -C $S/blender-skills checkout -q 7b6c2b12b00c9774d4e504f785db32ce9761f250 && cp -rn $S/blender-skills/.claude/skills/* ~/.claude/skills/ || true
 uv tool install "earshot @ git+https://github.com/Leonxlnx/earshot" || true
