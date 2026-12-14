@@ -29,6 +29,12 @@ for m in "$P/plugins/TokenEconomizer" thedotmack/claude-mem DietrichGebert/ponyt
 npx -y skills add nexu-io/openmotion --skill openmotion -y -g -a claude-code || true
 npx -y skills add vercel-labs/skills --skill find-skills -y -g -a claude-code || true
 uv tool install graphifyy && graphify install || true
+python3 - <<'PY' || true
+import json,os
+p=os.path.expanduser('~/.claude/settings.json'); d=json.load(open(p)) if os.path.exists(p) else {}
+d.update(model='sonnet', advisorModel='opus'); d.setdefault('env',{}).update(CLAUDE_CODE_SUBAGENT_MODEL='haiku', CLAUDE_CODE_SUBAGENT_MODEL_FORCE='1')
+json.dump(d,open(p,'w'),indent=2)
+PY
 claude plugin marketplace add lemomo-ai/lemo-opuscar || true; claude plugin install lemo-opuscar@lemolab || true
 S=~/skills-src; mkdir -p $S
 git clone -q https://github.com/arjun988/blender-skills $S/blender-skills && git -C $S/blender-skills checkout -q 7b6c2b12b00c9774d4e504f785db32ce9761f250 && cp -rn $S/blender-skills/.claude/skills/* ~/.claude/skills/ || true
