@@ -132,3 +132,18 @@ export const GymStrip: React.FC = () => {
     </AbsoluteFill>
   );
 };
+
+// ---------- D: CLEAN (kein Text, keine Effekte, keine Musik: Echtzeit, harte Schnitte genau auf den Zuegen)
+export const GymClean: React.FC = () => {
+  const f = useCurrentFrame();
+  const S = 75.6; // Start im Rohmaterial
+  const cuts = [18, ...P.slice(0, 4).map((p) => 18 + Math.round((p - S) * FPS)), G3_FRAMES];
+  const zs = [1, 1.35, 1.12, 1.5, 1];
+  return (
+    <AbsoluteFill style={{background: '#000', filter: GRADE}}>
+      <V at={0} dur={18} srcAt={50.7} rate={1.2} ox="50% 50%" />
+      {zs.map((z, i) => <V key={i} at={cuts[i]} dur={cuts[i + 1] - cuts[i]} srcAt={S + (cuts[i] - 18) / FPS} z0={z} z1={z + 0.05} />)}
+      <AbsoluteFill style={{background: '#000', opacity: Math.max(1 - cl(f, 0, 5), cl(f, G3_FRAMES - 8, G3_FRAMES - 1))}} />
+    </AbsoluteFill>
+  );
+};
