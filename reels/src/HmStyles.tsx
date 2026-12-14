@@ -12,28 +12,28 @@ if (typeof document !== 'undefined') {
   Promise.all([['Anton', 'Anton-Regular.ttf', '400'], ['Cinzel', 'Cinzel.ttf', '400 900'], ['Inter', 'Inter.ttf', '100 900'], ['JetBrains Mono', 'JetBrainsMono.ttf', '100 800']]
     .map(([f, file, w]) => new FontFace(f, `url('${staticFile(file)}')`, {weight: w}).load().then((x) => document.fonts.add(x)))).then(() => continueRender(fh));
 }
-const ease = (t: number, a: number, b: number, e = Easing.out(Easing.cubic)) => interpolate(t, [a, b], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: e});
-const fade = (t: number, a: number, b: number, d = 0.4) => Math.min(ease(t, a, a + d, Easing.linear), 1 - ease(t, b - d, b, Easing.linear));
-const Sfx: React.FC<{at: number; name: string; vol?: number}> = ({at, name, vol = 0.5}) => (
+export const ease = (t: number, a: number, b: number, e = Easing.out(Easing.cubic)) => interpolate(t, [a, b], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: e});
+export const fade = (t: number, a: number, b: number, d = 0.4) => Math.min(ease(t, a, a + d, Easing.linear), 1 - ease(t, b - d, b, Easing.linear));
+export const Sfx: React.FC<{at: number; name: string; vol?: number}> = ({at, name, vol = 0.5}) => (
   <Sequence from={Math.round(at * FPS)} layout="none"><Audio src={staticFile(`sfx/${name}.ogg`)} volume={vol} /></Sequence>);
-const clock = (s: number) => `${Math.floor(s / 3600)}:${String(Math.floor((s % 3600) / 60)).padStart(2, '0')}:${String(Math.floor(s % 60)).padStart(2, '0')}`;
-const mmss = (m: number) => `${Math.floor(m)}:${String(Math.round((m % 1) * 60)).padStart(2, '0')}`;
+export const clock = (s: number) => `${Math.floor(s / 3600)}:${String(Math.floor((s % 3600) / 60)).padStart(2, '0')}:${String(Math.floor(s % 60)).padStart(2, '0')}`;
+export const mmss = (m: number) => `${Math.floor(m)}:${String(Math.round((m % 1) * 60)).padStart(2, '0')}`;
 
 // Foto mit langsamer Kamerafahrt
-const Shot: React.FC<{src: string; t: number; a: number; b: number; fx?: number; fy?: number; z0?: number; z1?: number; style?: React.CSSProperties}> = ({src, t, a, b, fx = 0.5, fy = 0.4, z0 = 1.05, z1 = 1.2, style}) => (
+export const Shot: React.FC<{src: string; t: number; a: number; b: number; fx?: number; fy?: number; z0?: number; z1?: number; style?: React.CSSProperties}> = ({src, t, a, b, fx = 0.5, fy = 0.4, z0 = 1.05, z1 = 1.2, style}) => (
   <AbsoluteFill style={{opacity: fade(t, a, b), overflow: 'hidden'}}>
     <Img src={staticFile(`hm/${src}.jpg`)} style={{width: W, height: H, objectFit: 'cover', objectPosition: `${fx * 100}% ${fy * 100}%`, transformOrigin: `${fx * 100}% ${fy * 100}%`,
       transform: `scale(${interpolate(t, [a, b], [z0, z1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'})})`, ...style}} />
   </AbsoluteFill>);
 // Clip (Ton leise), start/dur in Sekunden
-const Clip: React.FC<{file: string; t: number; a: number; b: number; from: number; z?: number; style?: React.CSSProperties; vol?: number}> = ({file, t, a, b, from, z = 1.35, style, vol = 0.3}) => (
+export const Clip: React.FC<{file: string; t: number; a: number; b: number; from: number; z?: number; style?: React.CSSProperties; vol?: number; rate?: number}> = ({file, t, a, b, from, z = 1.35, style, vol = 0.3, rate = 1}) => (
   <Sequence from={Math.round(a * FPS)} durationInFrames={Math.round((b - a) * FPS)} layout="none">
     <AbsoluteFill style={{opacity: fade(t, a, b, 0.3), overflow: 'hidden'}}>
-      <OffthreadVideo src={staticFile(`hm/${file}.mp4`)} startFrom={Math.round(from * FPS)} volume={vol} style={{width: W, height: H, objectFit: 'cover', transform: `scale(${z})`, ...style}} />
+      <OffthreadVideo src={staticFile(`hm/${file}.mp4`)} startFrom={Math.round(from * FPS)} volume={vol} playbackRate={rate} style={{width: W, height: H, objectFit: 'cover', transform: `scale(${z})`, ...style}} />
     </AbsoluteFill></Sequence>);
 
 /* ========== 1) FILM: ruhig, warm, Kino-Balken, Cinzel ========== */
-const Grain: React.FC<{f: number; op?: number}> = ({f, op = 0.14}) => (
+export const Grain: React.FC<{f: number; op?: number}> = ({f, op = 0.14}) => (
   <AbsoluteFill style={{opacity: op, mixBlendMode: 'overlay', backgroundImage: `url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='300'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' seed='${f % 7}'/></filter><rect width='300' height='300' filter='url(%23n)'/></svg>")`,
     backgroundPosition: `${random('gx' + f) * 300}px ${random('gy' + f) * 300}px`}} />);
 const Title: React.FC<{t: number; a: number; b: number; text: string; sub?: string; top?: number; size?: number}> = ({t, a, b, text, sub, top = 1430, size = 74}) => (

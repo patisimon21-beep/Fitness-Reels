@@ -5,6 +5,7 @@ import {NobodyCamePower} from './NobodyCamePower';
 import {HmReel, HM_FRAMES} from './HmReel';
 import {HmPop, POP_FRAMES} from './HmPop';
 import {HmFilm, HmZine, HmHud, FILM_FRAMES, ZINE_FRAMES, HUD_FRAMES} from './HmStyles';
+import {HmZine2, HmCin, HmCineZine, ZINE2_FRAMES, CIN_FRAMES, CZ_FRAMES} from './HmStyles2';
 import {LaufReel, LAUF_FRAMES} from './LaufReel';
 
 export const Root = () => (
@@ -12,6 +13,9 @@ export const Root = () => (
   <Composition id="HmFilm" component={HmFilm} durationInFrames={FILM_FRAMES} fps={30} width={1080} height={1920} />
   <Composition id="HmZine" component={HmZine} durationInFrames={ZINE_FRAMES} fps={30} width={1080} height={1920} />
   <Composition id="HmHud" component={HmHud} durationInFrames={HUD_FRAMES} fps={30} width={1080} height={1920} />
+  <Composition id="HmZine2" component={HmZine2} durationInFrames={ZINE2_FRAMES} fps={30} width={1080} height={1920} />
+  <Composition id="HmCin" component={HmCin} durationInFrames={CIN_FRAMES} fps={30} width={1080} height={1920} />
+  <Composition id="HmCineZine" component={HmCineZine} durationInFrames={CZ_FRAMES} fps={30} width={1080} height={1920} />
   <Composition id="HmPop" component={HmPop} durationInFrames={POP_FRAMES} fps={30} width={1080} height={1920} />
   <Composition id="HmReel" component={HmReel} durationInFrames={HM_FRAMES} fps={30} width={1080} height={1920} />
   <Composition id="LaufReel" component={LaufReel} durationInFrames={LAUF_FRAMES} fps={30} width={1080} height={1920} />
